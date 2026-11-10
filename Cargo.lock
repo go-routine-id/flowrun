@@ -995,9 +995,9 @@ dependencies = [
 
 [[package]]
 name = "flowmaid"
-version = "0.33.0"
+version = "0.38.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c92bbd8b005b9e733f334bca9b745431d4ba3d8565672125b24c721dc38bfc43"
+checksum = "aaf949ec11df92eb2a53c0b74c8d605f77a6e8051a84e3d6b864732efda3c9db"
 
 [[package]]
 name = "flowrun"
